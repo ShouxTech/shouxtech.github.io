@@ -108,7 +108,7 @@ export const work = [
     {
         name: 'Brookhaven',
         year: '2026',
-        description: 'The largest game on Roblox.',
+        description: 'The most-played game on Roblox.',
         url: 'https://www.roblox.com/games/4924922222/Brookhaven-RP',
         icon: BHLogo,
         banner: BHBanner,
